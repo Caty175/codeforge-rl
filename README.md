@@ -1,5 +1,11 @@
 # CodeForge RL
 
+[Demo video](https://github.com/Caty175/codeforge-rl/releases/download/v0.1.0/codeforge-demo.mp4) · [Evaluation reports](reports/) · [Security findings](reports/security.md)
+
+**Developer preview.** The image scans have unresolved findings. Use trusted local fixtures only.
+
+[Installation](docs/installation.md) · [Architecture](docs/architecture.md) · [Task authoring](docs/task_authoring.md) · [Verification](docs/verification.md) · [Security](docs/security.md) · [Evaluation](docs/evaluation.md)
+
 Five Python challenges for evaluating coding agents. Each directory includes a task contract, starter image, reference implementation, verifier and local QA fixtures.
 
 | Task | Exercise | What the verifier checks |
