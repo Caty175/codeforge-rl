@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[metadata]
+id = "cf-004"
+title = "Graph Algorithm Optimization"
+description = "Optimize a CodeForge all-to-one distance extension in NetworkX."
+repository = "https://github.com/networkx/networkx"
+commit = "2acf1590f82757c01a57b81b8c5dfb79e60aa416"
+upstream_version = "3.4.2"
+license = "BSD-3-Clause"
+attribution = "NetworkX developers (see upstream LICENSE.txt)"
+language = "Python"
+category = "optimization"
+difficulty = "hard-expert"
+tags = ["graphs", "shortest-paths", "performance"]
+author = "CodeForge RL"
+version = "3.0.0"
+module = "networkx/algorithms/shortest_paths/challenge.py"
+
+[environment]
+cpus = 1
+memory_mb = 512
+storage_mb = 2048
+# Docker Compose enforces network_mode: none (Docker backend only).
+
+[metadata.budget]
+max_tokens = 4096
+max_output_tokens = 122880
+
+[agent]
+user = "10001"
+timeout_sec = 900.0
+
+[verifier]
+timeout_sec = 90.0

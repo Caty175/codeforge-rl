@@ -1,0 +1,34 @@
+schema_version = "1.4"
+
+[metadata]
+id = "cf-001"
+difficulty = "hard"
+category = "concurrency"
+title = "Concurrent HTTPX gateway"
+description = "Share in-flight requests while isolating waiter cancellation."
+author = "CodeForge RL"
+version = "1.0.0"
+language = "Python"
+module = "gateway.py"
+tags = ["HTTPX", "asyncio", "cancellation"]
+license = "BSD-3-Clause"
+attribution = "Encode OSS Ltd (see HTTPX LICENSE.md)"
+repository = "https://github.com/encode/httpx"
+commit = "26d48e0634e6ee9cdc0533996db289ce4b430177"
+dependency = "httpx==0.28.1"
+
+[environment]
+cpus = 1
+memory_mb = 512
+storage_mb = 2048
+
+[verifier]
+timeout_sec = 30.0
+
+[metadata.budget]
+max_tokens = 4096
+max_output_tokens = 122880
+
+[agent]
+user = "10001"
+timeout_sec = 900.0

@@ -1,0 +1,27 @@
+name: Task validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e '.[runner]'
+      - run: python codeforge.py validate all
+      - run: ./smoke.ps1 -SkipMicroblog
+        shell: pwsh
+      - run: python codeforge.py build all
+      - run: python check_submissions.py
+      - run: python -m unittest test_runner
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: submissions-${{ matrix.python }}
+          path: qa-results/matrix.json

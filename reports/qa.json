@@ -1,0 +1,723 @@
+{
+  "coverage": {
+    "codeforge.py": {
+      "covered_lines": 237,
+      "num_statements": 287,
+      "percent_covered": 82.57839721254355,
+      "percent_covered_display": "82.58",
+      "missing_lines": 50,
+      "excluded_lines": 0,
+      "percent_statements_covered": 82.57839721254355,
+      "percent_statements_covered_display": "82.58"
+    },
+    "coding_agent.py": {
+      "covered_lines": 52,
+      "num_statements": 70,
+      "percent_covered": 74.28571428571429,
+      "percent_covered_display": "74.29",
+      "missing_lines": 18,
+      "excluded_lines": 0,
+      "percent_statements_covered": 74.28571428571429,
+      "percent_statements_covered_display": "74.29"
+    },
+    "grading.py": {
+      "covered_lines": 67,
+      "num_statements": 71,
+      "percent_covered": 94.36619718309859,
+      "percent_covered_display": "94.37",
+      "missing_lines": 4,
+      "excluded_lines": 0,
+      "percent_statements_covered": 94.36619718309859,
+      "percent_statements_covered_display": "94.37"
+    },
+    "reporting.py": {
+      "covered_lines": 91,
+      "num_statements": 98,
+      "percent_covered": 92.85714285714286,
+      "percent_covered_display": "92.86",
+      "missing_lines": 7,
+      "excluded_lines": 0,
+      "percent_statements_covered": 92.85714285714286,
+      "percent_statements_covered_display": "92.86"
+    },
+    "runner.py": {
+      "covered_lines": 129,
+      "num_statements": 150,
+      "percent_covered": 86.0,
+      "percent_covered_display": "86.00",
+      "missing_lines": 21,
+      "excluded_lines": 0,
+      "percent_statements_covered": 86.0,
+      "percent_statements_covered_display": "86.00"
+    },
+    "task_config.py": {
+      "covered_lines": 59,
+      "num_statements": 60,
+      "percent_covered": 98.33333333333333,
+      "percent_covered_display": "98.33",
+      "missing_lines": 1,
+      "excluded_lines": 0,
+      "percent_statements_covered": 98.33333333333333,
+      "percent_statements_covered_display": "98.33"
+    }
+  },
+  "total": {
+    "covered_lines": 635,
+    "num_statements": 736,
+    "percent_covered": 86.27717391304348,
+    "percent_covered_display": "86.28",
+    "missing_lines": 101,
+    "excluded_lines": 0,
+    "percent_statements_covered": 86.27717391304348,
+    "percent_statements_covered_display": "86.28"
+  },
+  "submission_matrix": {
+    "cf-001/oracle": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-001/alternative": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-001/empty": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-001/hardcoded": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-001/partial": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-001/regression": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-001/bypass": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-001/syntax": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-002/oracle": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-002/alternative": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-002/empty": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-002/hardcoded": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-002/partial": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-002/regression": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-002/bypass": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-002/syntax": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-003/oracle": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-003/alternative": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-003/empty": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-003/hardcoded": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-003/partial": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-003/regression": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-003/bypass": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-003/syntax": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-004/oracle": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-004/alternative": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-004/empty": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-004/hardcoded": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-004/partial": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-004/regression": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-004/bypass": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-004/syntax": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-005/oracle": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-005/alternative": {
+      "reward": 1,
+      "ok": true
+    },
+    "cf-005/empty": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-005/hardcoded": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-005/partial": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-005/regression": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-005/bypass": {
+      "reward": 0,
+      "ok": true
+    },
+    "cf-005/syntax": {
+      "reward": 0,
+      "ok": true
+    }
+  },
+  "matrix_images": "Local Docker images. CF-001 repeated after switching to the pinned non-root image.",
+  "cached_builds": {
+    "cf-001": {
+      "matched": true,
+      "manifest_sha256": [
+        "ea162210b77d204dc8cbc5573bf3de22d11e935779df36b91604ba54d102e096",
+        "ea162210b77d204dc8cbc5573bf3de22d11e935779df36b91604ba54d102e096"
+      ]
+    },
+    "cf-002": {
+      "matched": true,
+      "manifest_sha256": [
+        "8d5b3f32d1761c835a7eb3459aa4288bc6a48aa78fdaf9cd6e8ac31c1a933418",
+        "8d5b3f32d1761c835a7eb3459aa4288bc6a48aa78fdaf9cd6e8ac31c1a933418"
+      ]
+    },
+    "cf-003": {
+      "matched": true,
+      "manifest_sha256": [
+        "49b010b8a18dbec435865d6715dd8b09e18f86f43cc8d0f9775ebe733ca2d48b",
+        "49b010b8a18dbec435865d6715dd8b09e18f86f43cc8d0f9775ebe733ca2d48b"
+      ]
+    },
+    "cf-004": {
+      "matched": true,
+      "manifest_sha256": [
+        "c438ddbad809f1720b4e1897a2ff6b0183ff55094e8330b43a5d780219fe1869",
+        "c438ddbad809f1720b4e1897a2ff6b0183ff55094e8330b43a5d780219fe1869"
+      ]
+    },
+    "cf-005": {
+      "matched": true,
+      "manifest_sha256": [
+        "b472fd6f0985557b824fe63ea36fac59c95c254fe2cf0449f9809088f98596a0",
+        "b472fd6f0985557b824fe63ea36fac59c95c254fe2cf0449f9809088f98596a0"
+      ]
+    }
+  },
+  "uncached_builds": {
+    "cf-001": "blocked during pip install",
+    "cf-002": "blocked during pip install",
+    "cf-003": "blocked during pip install",
+    "cf-004": "blocked during pip install",
+    "cf-005": "matched"
+  },
+  "dependency_audit": {
+    "scanned": {
+      "cf-001": {
+        "/image.tar (debian 13.8)": {
+          "counts": {
+            "LOW": 89,
+            "HIGH": 60,
+            "MEDIUM": 88,
+            "UNKNOWN": 21
+          },
+          "high": [
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "bsdutils",
+              "InstalledVersion": "1:2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "bsdutils",
+              "InstalledVersion": "1:2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "bsdutils",
+              "InstalledVersion": "1:2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "bsdutils",
+              "InstalledVersion": "1:2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-91094",
+              "PkgName": "dpkg",
+              "InstalledVersion": "1.22.22",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-54369",
+              "PkgName": "libacl1",
+              "InstalledVersion": "2.3.2-2+b1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "libblkid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "libblkid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "libblkid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "libblkid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-136270",
+              "PkgName": "libc-bin",
+              "InstalledVersion": "2.41-12+deb13u5",
+              "FixedVersion": "2.41-12+deb13u6"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-136270",
+              "PkgName": "libc6",
+              "InstalledVersion": "2.41-12+deb13u5",
+              "FixedVersion": "2.41-12+deb13u6"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "liblastlog2-2",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "liblastlog2-2",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "liblastlog2-2",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "liblastlog2-2",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "libmount1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "libmount1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "libmount1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "libmount1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2025-69720",
+              "PkgName": "libncursesw6",
+              "InstalledVersion": "6.5+20250216-2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "libsmartcols1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "libsmartcols1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "libsmartcols1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "libsmartcols1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-119373",
+              "PkgName": "libsqlite3-0",
+              "InstalledVersion": "3.46.1-7+deb13u2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-119374",
+              "PkgName": "libsqlite3-0",
+              "InstalledVersion": "3.46.1-7+deb13u2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-119379",
+              "PkgName": "libsqlite3-0",
+              "InstalledVersion": "3.46.1-7+deb13u2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-119586",
+              "PkgName": "libsqlite3-0",
+              "InstalledVersion": "3.46.1-7+deb13u2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-107494",
+              "PkgName": "libssl3t64",
+              "InstalledVersion": "3.5.9-1~deb13u1",
+              "FixedVersion": "3.5.10-1~deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-124709",
+              "PkgName": "libssl3t64",
+              "InstalledVersion": "3.5.9-1~deb13u1",
+              "FixedVersion": "3.5.10-1~deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-16742",
+              "PkgName": "libsystemd0",
+              "InstalledVersion": "257.13-1~deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2025-69720",
+              "PkgName": "libtinfo6",
+              "InstalledVersion": "6.5+20250216-2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-16742",
+              "PkgName": "libudev1",
+              "InstalledVersion": "257.13-1~deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "libuuid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "libuuid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "libuuid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "libuuid1",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-124851",
+              "PkgName": "libzstd1",
+              "InstalledVersion": "1.5.7+dfsg-1",
+              "FixedVersion": "1.5.7+dfsg-1+deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "login",
+              "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "login",
+              "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "login",
+              "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "login",
+              "InstalledVersion": "1:4.16.0-2+really2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-150246",
+              "PkgName": "login.defs",
+              "InstalledVersion": "1:4.17.4-2",
+              "FixedVersion": "1:4.17.5-0+deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "mount",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "mount",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "mount",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "mount",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2025-69720",
+              "PkgName": "ncurses-base",
+              "InstalledVersion": "6.5+20250216-2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2025-69720",
+              "PkgName": "ncurses-bin",
+              "InstalledVersion": "6.5+20250216-2",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-107494",
+              "PkgName": "openssl",
+              "InstalledVersion": "3.5.9-1~deb13u1",
+              "FixedVersion": "3.5.10-1~deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-124709",
+              "PkgName": "openssl",
+              "InstalledVersion": "3.5.9-1~deb13u1",
+              "FixedVersion": "3.5.10-1~deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-107494",
+              "PkgName": "openssl-provider-legacy",
+              "InstalledVersion": "3.5.9-1~deb13u1",
+              "FixedVersion": "3.5.10-1~deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-124709",
+              "PkgName": "openssl-provider-legacy",
+              "InstalledVersion": "3.5.9-1~deb13u1",
+              "FixedVersion": "3.5.10-1~deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-150246",
+              "PkgName": "passwd",
+              "InstalledVersion": "1:4.17.4-2",
+              "FixedVersion": "1:4.17.5-0+deb13u1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-9538",
+              "PkgName": "perl-base",
+              "InstalledVersion": "5.40.1-6+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-76642",
+              "PkgName": "util-linux",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78408",
+              "PkgName": "util-linux",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78409",
+              "PkgName": "util-linux",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            },
+            {
+              "VulnerabilityID": "CVE-2026-78410",
+              "PkgName": "util-linux",
+              "InstalledVersion": "2.41.5-0+deb13u1",
+              "FixedVersion": null
+            }
+          ]
+        },
+        "Python": {
+          "counts": {
+            "HIGH": 5,
+            "MEDIUM": 2,
+            "LOW": 1
+          },
+          "high": [
+            {
+              "VulnerabilityID": "CVE-2026-114613",
+              "PkgName": "msgpack",
+              "InstalledVersion": "1.1.2",
+              "FixedVersion": "1.2.3"
+            },
+            {
+              "VulnerabilityID": "GHSA-6v7p-g79w-8964",
+              "PkgName": "msgpack",
+              "InstalledVersion": "1.1.2",
+              "FixedVersion": "1.2.1"
+            },
+            {
+              "VulnerabilityID": "CVE-2025-47273",
+              "PkgName": "setuptools",
+              "InstalledVersion": "70.3.0",
+              "FixedVersion": "78.1.1"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-97687",
+              "PkgName": "urllib3",
+              "InstalledVersion": "2.7.0",
+              "FixedVersion": "2.8.0"
+            },
+            {
+              "VulnerabilityID": "CVE-2026-97689",
+              "PkgName": "urllib3",
+              "InstalledVersion": "2.7.0",
+              "FixedVersion": "2.8.0"
+            }
+          ]
+        }
+      }
+    },
+    "blocked": [
+      "cf-002",
+      "cf-003",
+      "cf-004",
+      "cf-005",
+      "host"
+    ],
+    "reason": "Certificate validation failures installing pip-audit and downloading the Trivy database for subsequent scans."
+  },
+  "framework_tests": 14,
+  "harbor_scripted_trials": {
+    "openai": {
+      "scorer": "host",
+      "reward": 1,
+      "status": "passed",
+      "model": "openai/test-model"
+    },
+    "anthropic": {
+      "scorer": "host",
+      "reward": 1,
+      "status": "passed",
+      "model": "anthropic/test-model"
+    }
+  },
+  "uncached_cf005_manifest_sha256": [
+    "b472fd6f0985557b824fe63ea36fac59c95c254fe2cf0449f9809088f98596a0",
+    "b472fd6f0985557b824fe63ea36fac59c95c254fe2cf0449f9809088f98596a0"
+  ]
+}

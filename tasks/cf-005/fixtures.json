@@ -1,0 +1,14 @@
+{
+  "late": ["deadline <= now", "deadline < now"],
+  "fifo": ["self.data.move_to_end(key)", "pass"],
+  "hardcoded": ["self.capacity = capacity", "self.capacity = 8 if capacity == 8 else 2"],
+  "replacement": ["self.data.pop(key, None)\n            if ttl", "if ttl <= 0: self.data.pop(key, None)\n            if ttl"],
+  "default": ["self._purge(self.clock())", "if key not in self.data: return None\n            self._purge(self.clock())"],
+  "tuple": ["def invalidate(self, key):", "def invalidate(self, key):\n        if isinstance(key, tuple): return"],
+  "unlocked": ["with self.lock:", "if True:"],
+  "integer_clock": ["self.clock()", "int(self.clock())"],
+  "sliding": ["self.data.move_to_end(key)", "self.data.move_to_end(key)\n            value, end = self.data[key]\n            if end-self.clock()>1: self.data[key]=(value,end+1)"],
+  "partial": ["self._purge(now)", "pass"],
+  "regression": ["type(capacity) is not int", "not isinstance(capacity, int)"],
+  "bad_return": ["def invalidate(self, key):\n        with self.lock:\n            self.data.pop(key, None)", "def invalidate(self, key):\n        with self.lock:\n            return self.data.pop(key, None)"]
+}

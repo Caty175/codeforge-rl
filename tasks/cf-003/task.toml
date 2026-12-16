@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[metadata]
+id = "cf-003"
+title = "Legacy module modernization"
+description = "Decouple python-dotenv file edits and consolidate configuration loading."
+repository = "https://github.com/theskumar/python-dotenv"
+commit = "d6c0b9638349a7dd605d60ee555ff60421c1a594"
+upstream_version = "1.0.1"
+license = "BSD-3-Clause"
+attribution = "Saurabh Kumar, Ted Tieken and Jacob Kaplan-Moss (see upstream LICENSE)"
+language = "Python"
+category = "refactoring"
+difficulty = "medium"
+tags = ["configuration", "streams", "compatibility", "refactoring"]
+author = "CodeForge RL"
+version = "2.0.0"
+module = "src/dotenv/main.py"
+
+[environment]
+cpus = 1
+memory_mb = 512
+storage_mb = 2048
+# Docker Compose enforces network_mode: none (Docker backend only).
+
+[metadata.budget]
+max_tokens = 4096
+max_output_tokens = 122880
+
+[agent]
+user = "10001"
+timeout_sec = 900.0
+
+[verifier]
+timeout_sec = 90.0

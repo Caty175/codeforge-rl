@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+jobs/
+*.log
+results.json
+*.egg-info/
+.env
+.env.*
+*.pem
+*.key
+secrets/
+.qa-tools/
+.coverage*
+qa-results/
+.vscode/

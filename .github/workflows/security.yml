@@ -1,0 +1,46 @@
+name: Security
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  dependencies:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install '.[runner]' pip-audit coverage
+      - run: python -m pip check
+      - run: python -m pip_audit --format json --output audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dependencies-${{ matrix.python }}
+          path: audit.json
+
+  images:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [cf-001, cf-002, cf-003, cf-004, cf-005]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check_builds.py ${{ matrix.task }}
+      - name: Scan operating system and application packages
+        if: always()
+        run: |
+          docker save codeforge-qa-${{ matrix.task }}:1 -o "$RUNNER_TEMP/image.tar"
+          docker run --rm -v "$RUNNER_TEMP/image.tar:/image.tar:ro" aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 image --db-repository ghcr.io/aquasecurity/trivy-db:2 --input /image.tar --scanners vuln --exit-code 1 --format json > scan.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: image-${{ matrix.task }}
+          path: |
+            qa-results/fresh
+            scan.json

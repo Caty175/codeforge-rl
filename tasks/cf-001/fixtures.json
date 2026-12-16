@@ -1,0 +1,5 @@
+{
+  "alternative": ["await asyncio.wait({task})", "ready = asyncio.Event()\n        task.add_done_callback(lambda _: ready.set())\n        await ready.wait()"],
+  "unsafe_key": ["key = (url, token)", "key = url"],
+  "unshielded": ["await asyncio.wait({task})", "await task"]
+}

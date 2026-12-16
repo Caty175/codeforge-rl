@@ -1,0 +1,34 @@
+{
+  "wrong_default": [
+    "\"limit\", \"20\"",
+    "\"limit\", \"1\""
+  ],
+  "overfetch": [
+    "limit + 1 - len(rows)",
+    "limit + 100 - len(rows)"
+  ],
+  "reject_99": [
+    "if not raw.isascii()",
+    "if raw == \"99\" or not raw.isascii()"
+  ],
+  "wrong_boundary": [
+    "rows[limit - 1]",
+    "rows[limit]"
+  ],
+  "skip_ties": [
+    "AND id {op} :uid",
+    "AND 0"
+  ],
+  "unbound": [
+    "(group, sort) != (initial, order)",
+    "False"
+  ],
+  "fixed_key": [
+    "current_app.secret_key",
+    "\"constant\""
+  ],
+  "linear_seek": [
+    "id {op} :uid",
+    "(id+0) {op} :uid"
+  ]
+}

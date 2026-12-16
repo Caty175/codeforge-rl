@@ -1,0 +1,10 @@
+services:
+  main:
+    network_mode: none
+    privileged: false
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 64
+    cpus: 1
+    mem_limit: 512m
+    memswap_limit: 512m

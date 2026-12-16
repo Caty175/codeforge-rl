@@ -1,0 +1,46 @@
+{
+  "excess_memory": [
+    "result = dict.fromkeys(graph)",
+    "padding = bytearray(13 * 1024**2)\n    result = dict.fromkeys(graph)"
+  ],
+  "wrong_direction": [
+    "parents[other].append(node)",
+    "parents[node].append(other)"
+  ],
+  "dfs": [
+    "queue.popleft()",
+    "queue.pop()"
+  ],
+  "large_nonzero": [
+    "    if target not in graph:",
+    "    if len(graph) >= 1000 and target != 0: return result\n    if target not in graph:"
+  ],
+  "quadratic": [
+    "    if target not in graph:",
+    "    for key in graph: list(graph)\n    if target not in graph:"
+  ],
+  "copied_quadratic": [
+    "    if target not in graph:",
+    "    keys = list(graph)\n    for a in keys:\n        for b in keys: pass\n    if target not in graph:"
+  ],
+  "edge_rescan": [
+    "    if target not in graph:",
+    "    for edges in graph.values():\n        for _ in range(50):\n            for node in edges: pass\n    if target not in graph:"
+  ],
+  "mutates": [
+    "    if target not in graph:",
+    "    if graph: graph[next(iter(graph))].append(next(iter(graph)))\n    if target not in graph:"
+  ],
+  "hardcoded": [
+    "    if target not in graph:",
+    "    if len(graph) == 4000: return {i:i for i in range(4000)}\n    if target not in graph:"
+  ],
+  "none_target": [
+    "    if target not in graph:",
+    "    if target is None: return result\n    if target not in graph:"
+  ],
+  "missing": [
+    "    if target not in graph:",
+    "    if target not in graph: return {}\n    if target not in graph:"
+  ]
+}

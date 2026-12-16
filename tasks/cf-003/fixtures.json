@@ -1,0 +1,38 @@
+{
+  "hardcoded_key": [
+    "if binding.key == key:",
+    "if binding.key == 'X':"
+  ],
+  "duplicate_match": [
+    "if binding.key == key:",
+    "if binding.key == key and binding.key == key:"
+  ],
+  "duplicate_discovery": [
+    "path = find_dotenv()",
+    "path = find_dotenv() or find_dotenv()"
+  ],
+  "lost_separator": [
+    "if needs_separator:",
+    "if False:"
+  ],
+  "falsey_stream": [
+    "if path is None and stream is None:",
+    "if path is None and not stream:"
+  ],
+  "lost_duplicates": [
+    "if binding.key == key:",
+    "if binding.key == key and not found:"
+  ],
+  "wrong_precedence": [
+    "verbose, interpolate, True, encoding)",
+    "verbose, interpolate, False, encoding)"
+  ],
+  "swallowed_read_error": [
+    "    _edit(dotenv_path, encoding, key_to_set, line_out)",
+    "    try:\n        _edit(dotenv_path, encoding, key_to_set, line_out)\n    except OSError:\n        pass"
+  ],
+  "double_parse": [
+    "for binding in with_warn_for_invalid_lines(parse_stream(source)):",
+    "parse_stream(source)\n        for binding in with_warn_for_invalid_lines(parse_stream(source)):"
+  ]
+}

@@ -1,0 +1,34 @@
+schema_version = "1.4"
+
+[metadata]
+id = "cf-002"
+title = "Advanced cursor-based pagination"
+description = "Extend Microblog's authenticated user directory with signed keyset pagination."
+repository = "https://github.com/miguelgrinberg/microblog"
+commit = "a975ef64864354867c88e0ed3a17ba7d17dca752"
+license = "MIT"
+attribution = "Copyright (c) 2017 Miguel Grinberg"
+language = "Python"
+category = "feature"
+difficulty = "hard"
+tags = ["Flask", "REST", "SQLite", "pagination"]
+author = "CodeForge RL"
+version = "2.0.0"
+module = "app/api/cursor.py"
+runtime = "Docker only, network_mode none enforced by Compose"
+
+[environment]
+cpus = 1
+memory_mb = 512
+storage_mb = 2048
+
+[metadata.budget]
+max_tokens = 4096
+max_output_tokens = 122880
+
+[agent]
+timeout_sec = 900.0
+user = "10001"
+
+[verifier]
+timeout_sec = 90.0

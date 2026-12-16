@@ -1,0 +1,26 @@
+[project]
+name = "codeforge-rl"
+version = "0.1.0"
+requires-python = ">=3.13,<3.15"
+dependencies = ["httpx==0.28.1"]
+
+[project.optional-dependencies]
+runner = ["harbor==0.28.0"]
+
+[project.scripts]
+codeforge = "codeforge:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["codeforge", "runner", "coding_agent", "task_config", "reporting", "grading"]
+
+[tool.coverage.run]
+source = ["codeforge", "runner", "coding_agent", "grading", "task_config", "reporting"]
+
+[tool.coverage.report]
+precision = 2
+fail_under = 85
+show_missing = true

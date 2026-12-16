@@ -1,0 +1,29 @@
+schema_version = "1.4"
+
+[metadata]
+id = "{{id}}"
+origin = "synthetic"
+title = "Count distinct values"
+description = "Count unique integers in a list."
+language = "Python"
+category = "bug-fixing"
+difficulty = "easy"
+tags = ["collections"]
+author = "CodeForge RL"
+version = "1.0.0"
+module = "challenge.py"
+
+[metadata.budget]
+max_tokens = 4096
+max_output_tokens = 122880
+
+[environment]
+cpus = 1
+memory_mb = 512
+storage_mb = 2048
+
+[agent]
+timeout_sec = 900.0
+
+[verifier]
+timeout_sec = 30.0
