@@ -1,6 +1,8 @@
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+FROM python:3.13-alpine@sha256:8451adc2cf05f2fb0c76ef80e3a9f9b6866b1d20137f6d39e9dc955c41cb7f56
+RUN apk add --no-cache bash=5.3.9-r2 && python -m pip install --no-cache-dir --upgrade pip==26.3.1
 WORKDIR /app
 RUN pip install --no-cache-dir httpx==0.28.1
-RUN useradd -u 10001 -m candidate && install -d -o 10001 -g 10001 /logs/verifier
+RUN adduser -D -u 10001 candidate && install -d -o 10001 -g 10001 /logs/verifier
 COPY --chown=10001:10001 gateway.py .
+RUN python -m pip uninstall -y pip
 USER 10001:10001
