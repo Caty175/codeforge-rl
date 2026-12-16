@@ -1,3 +1,3 @@
 #!/bin/sh
 set -eu
-cp /solution/challenge.py /app/challenge.py
+cat /solution/challenge.py > /app/challenge.py
