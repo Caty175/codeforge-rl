@@ -2,7 +2,7 @@
 
 [Demo video](https://github.com/Caty175/codeforge-rl/releases/download/v0.1.0/codeforge-demo.mp4) · [Evaluation reports](reports/) · [Security findings](reports/security.md)
 
-**Security update.** Use the updated images on main. The original v0.1.0 preview predates the [image fixes](reports/security.md).
+**Security update.** Use v0.1.1 or later and rebuild with `codeforge build all`. The original v0.1.0 preview predates the [image fixes](reports/security.md).
 
 [Installation](docs/installation.md) · [Architecture](docs/architecture.md) · [Task authoring](docs/task_authoring.md) · [Verification](docs/verification.md) · [Security](docs/security.md) · [Evaluation](docs/evaluation.md)
 
