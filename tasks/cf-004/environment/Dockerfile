@@ -1,5 +1,5 @@
 FROM python:3.12-alpine@sha256:cacea6413405af7efdaae645a67f890109dc8a3b5f138162491a2e56e87306a8
-RUN apk add --no-cache bash=5.3.9-r2 && python -m pip install --no-cache-dir --upgrade pip==26.3.1
+RUN apk upgrade --no-cache && apk add --no-cache bash && python -m pip install --no-cache-dir --upgrade pip==26.3.1
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PYTHONPATH=/app OPENBLAS_NUM_THREADS=1
 WORKDIR /app
 ADD https://github.com/networkx/networkx.git#2acf1590f82757c01a57b81b8c5dfb79e60aa416 /app/
